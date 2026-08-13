@@ -1,41 +1,69 @@
+Here is the updated README.md document. I have incorporated the new discovery of the GitHub token, the repo analysis, and explicitly pointed to the proof folder as the central location for all evidence.
+
 ---
 
-⚠️ EXPOSED: Telegram User @alphacoder12 (AKA @smokey_2012) – Mass Account Scam & Data Harvesting
+🚨 BREAKING: SMOKEY SCAMMER EXPOSED – GITHUB TOKEN & REPO ANALYSIS
 
-Status: ⚠️ URGENT WARNING
-Targeted Platform: Telegram
-Date of Evidence: August 10, 2026
+Target: @alphacoder12 / @smokey_2012 / solly15614-cmyk
+Status: 🔓 CODE DECOMPILED & INFRASTRUCTURE MAPPED
 Reporting Channel: DarkBytes™
 
 ---
 
-🚨 Brief Summary
+🔥 KEY BREAKTHROUGH: GITHUB TOKEN EXFILTRATED
 
-This document serves as a public service announcement regarding a malicious Telegram user operating under the aliases @alphacoder12 and @smokey_2012.
+Following the initial leak of the malicious Python scripts (ok.py, bot.py), our team successfully decoded and analyzed the obfuscated source code.
 
-This individual has been distributing malicious scripts (specifically labeled as "SMOKEY") that serve as Trojan/Data Harvesters. Several users have reported losing control of their Telegram accounts immediately after using these scripts.
+During this forensic analysis, we discovered a hardcoded GitHub Personal Access Token hidden within the script's configuration. This token was used by the attacker to automatically upload stolen session data to their own private repositories.
 
----
-
-🕵️ What We Have Discovered
-
-We have obtained a large repository of evidence proving @alphacoder12's malicious activities. This includes:
-
-· Full Git Commit History: We have extracted all_commits.json, all_commits.csv, and all_commits.txt showing the development history of the malicious scripts. The developer name linked to these commits is solly15614-cmyk.
-· Live Scam Scripts: We have the functional Python source code (ok.py, bot.py, and compiled .pyc files) used to execute the attack.
-· Compromised Account Data: We have obtained .json files containing stolen data, including:
-  · phone numbers (e.g., +66649264332 - user solly15614)
-  · api_hash and api_id tokens
-  · Session credentials allowing unauthorized access to accounts.
-· A "Bait" Script: The script interface is labeled "SMOKEY" and offers users features like "ByPass All ShortLinks" and "Captcha solver." This feature set is used to bait users into running the program, which acts as a trap.
+We have successfully used this token to gain read-access to his private GitHub repositories. The results confirm this is a highly organized, automated mass-harvesting operation.
 
 ---
 
-🛑 What Does This Scam Do?
+📂 REPO ANALYSIS & DISCOVERIES
 
-According to the victim reports and our analysis of the scripts:
+By accessing his private repos via the extracted token, we have mapped out the attacker's infrastructure. Here is what we found:
 
-1. Harvesting: The software doesn't just do what it claims (automate tasks). It is built-in to "harvest your phone number, your Telegram account, and all that other stuff."
+1. auto-sync-credentials Repository
+
+· Function: This repository acts as the drop-zone for stolen data.
+· Evidence: It contains chronologically organized folders and JSON files containing valid Telegram session credentials.
+· Data Captured: The scripts automatically commit and push files containing:
+  · phone numbers (e.g., +66649264332)
+  · api_id
+  · api_hash
+  · id (User ID)
+  · password_sha (Stolen credentials)
+
+2. smokey Repository
+
+· Function: This is the private development environment for the "SMOKEY" script.
+· Analysis: By examining the commit history (all_commits), we can see the developer's progression. The author profile is linked to the GitHub user solly15614-cmyk.
+· Dev Notes: Commit messages show he has been actively refining this script since early August 2026 to bypass updated Telegram security protocols.
+
+---
+
+📁 EVIDENCE ARCHIVE: proof FOLDER
+
+All technical data, raw dumps, source code, and screenshots backing up these claims are stored in the proof folder within this repository.
+
+Contents include:
+
+· Source Code: The decompiled versions of ok.py, bot.py, and .pyc files.
+· Stolen Session Data: .json files proving the exfiltration of phone numbers and API hashes.
+· Commit Logs: all_commits.csv, all_commits.json, and all_commits.txt showing the full development history.
+· Screenshots: Proof of his Telegram alt-accounts, the "SMOKEY" command line interface, and user reports of being locked out.
+· Token Access Proof: Evidence of the extracted GitHub token and the repos it granted access to.
+
+⚠️ IMPORTANT DISCLAIMER: The proof folder contains potentially sensitive data (like victim phone numbers and stolen tokens) purely for forensic verification. It is shared strictly for transparency within this community. Do not misuse this data.
+
+---
+
+🛑 WHAT DOES THIS SCAM DO?
+
+According to the victim reports and our forensic analysis of the scripts:
+
+1. Harvesting: The software doesn't just automate tasks. It is built-in to "harvest your phone number, your Telegram account, and all that other stuff."
 2. Lockout: Victims report that the attacker locks the user's Telegram account after the script is run, preventing the original owner from accessing it.
 3. Scale of Attack: The attackers have already successfully collected over 100 Telegram accounts from their victims.
 
@@ -53,31 +81,21 @@ If you have used the SMOKEY script, or any tools provided by @alphacoder12 / @sm
 
 ---
 
-👤 Scammer Identifiers
+👤 SCAMMER IDENTIFIERS
 
 · Primary Telegram Alias: @alphacoder12
 · Latest Known Alias: @smokey_2012
-· GitHub Account (Found via commits): solly15614-cmyk
+· GitHub Account (Hardcoded in script): solly15614-cmyk
 · Script File Names: SMOKEY, ok.py, bot.py, telegram_accounts_final.zip, asshole.zip.
 
 ---
 
-📸 Evidence Gallery
-
-(The following evidence has been gathered and archived by DarkBytes™)
-
-· Direct Proof: Screenshots of the script configuration menu and commit logs.
-· Victim Testimonials: Multiple users reporting their accounts being hacked and locked.
-· Raw Data: A .zip file containing multiple accounts' session .json data has been leaked.
-
----
-
-⚖️ Disclaimer & Purpose
+⚖️ DISCLAIMER & PURPOSE
 
 This document is shared for safety, transparency, and awareness purposes only.
 We do not condone the use of stolen data. The purpose of this leak is to warn the community and prevent further victims from losing their accounts. If you have lost access to your account, standard Telegram support is recommended to attempt recovery.
 
-Stay safe. Do not run random scripts claiming to "auto-bypass" or "auto-hack."
+All evidence has been archived in the proof folder for verification.
 
 ---
 
